@@ -4,6 +4,8 @@
 
 computer science student who builds things he actually wants to use: a voice assistant, a retail forecasting tool and a cozy café game.
 
+[linkedin](https://www.linkedin.com/in/ahmed-al-falahi-48a7223a6/)
+
 ---
 
 ### core skills
