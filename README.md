@@ -2,9 +2,9 @@
 
 ### about
 
-computer science student who builds things he actually wants to use: a voice assistant, a retail forecasting tool and a cozy café game.
+a computer science student
 
-<a href="https://www.linkedin.com/in/ahmed-al-falahi-48a7223a6/"><img src="https://skillicons.dev/icons?i=linkedin" alt="" height="24" align="center"> linkedin</a>
+<a href="https://www.linkedin.com/in/ahmed-al-falahi-48a7223a6/"><img src="https://skillicons.dev/icons?i=linkedin" alt="" height="24" align="center"></a>&nbsp;&nbsp;&nbsp;<a href="https://www.linkedin.com/in/ahmed-al-falahi-48a7223a6/">linkedin</a>
 
 ---
 
