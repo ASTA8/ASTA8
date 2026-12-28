@@ -8,9 +8,9 @@ computer science student who builds things he actually wants to use: a voice ass
 
 ### core skills
 
-<img src="https://skillicons.dev/icons?i=python,cs,kotlin,r,sqlite,sklearn,androidstudio,robloxstudio,blender,linux,git,visualstudio" alt="Python, C#, Kotlin, R, SQLite, scikit-learn, Android Studio, Roblox Studio, Blender, Linux, Git, Visual Studio">
+<img src="https://skillicons.dev/icons?i=python,c,cs,java,kotlin,sqlite,sklearn,androidstudio,robloxstudio,blender,linux,git,visualstudio" alt="Python, C, C#, Java, Kotlin, SQLite, scikit-learn, Android Studio, Roblox Studio, Blender, Linux, Git, Visual Studio">
 
-- **languages:** python · c# · kotlin · sql · r · luau
+- **languages:** python · c · c# · java · kotlin · sql · luau
 - **data & ml:** pandas · scikit-learn · streamlit · plotly
 - **apps & games:** .net · android · roblox studio · blender
 - **tools:** git · linux · visual studio · vs code · webstorm
