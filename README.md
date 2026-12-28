@@ -11,7 +11,6 @@ computer science student who builds things he actually wants to use: a voice ass
 <img src="https://skillicons.dev/icons?i=python,c,cs,java,sqlite,androidstudio,robloxstudio,blender,linux,git,visualstudio" alt="Python, C, C#, Java, SQLite, Android Studio, Roblox Studio, Blender, Linux, Git, Visual Studio">
 
 - **languages:** python · c · c# · java · sql · luau
-- **data:** pandas
 - **apps & games:** .net · android · roblox studio · blender
 - **tools:** git · linux · visual studio · vs code · webstorm
 
@@ -21,7 +20,7 @@ computer science student who builds things he actually wants to use: a voice ass
 
 - **next** · a personal voice assistant for windows, with a linux host and an android app
 - **shelfwise** · turns daily shop sales into forecasts and order suggestions, tested on simulated data
-- **café game** · a cozy multiplayer café game for roblox
+- **café game** · a cozy multiplayer café game
 
 <sub>not public yet, links will follow</sub>
 
