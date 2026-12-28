@@ -1,4 +1,4 @@
-<img src="banner.svg" alt="Asta the builder" width="100%">
+<img src="banner.svg?v=2" alt="Asta" width="100%">
 
 ### about
 
